@@ -1,10 +1,17 @@
 # ARPAN.OS — setup
 
-1. Upload the contents of this folder to the root of `arpanpandey01/arpanpandey01`.
-2. Keep `README.md`, `.github/`, `scripts/`, and `assets/` at the repository root.
-3. In GitHub, open **Settings → Actions → General → Workflow permissions** and allow read/write access if repository policy requires it. The workflow also requests `contents: write`.
-4. Open **Actions → Refresh daily transmission → Run workflow** once to test it. Scheduled runs occur daily at 09:47 India time (04:17 UTC).
-5. Edit the project rows in README.md to add the exact repository URLs. The README intentionally does not invent them.
-6. If the daily workflow cannot push because of organization rules, enable GitHub Actions write access for this repository.
+The profile README and its custom-rendered GIF assets live at the repository root.
 
-The GIFs are custom-rendered animations (not AI-generated images). The profile README is designed to remain readable even if external stats services are temporarily unavailable.
+## Daily transmission
+
+The scheduled workflow is stored at `.github/workflows/daily-transmission.yml`. It updates the marked code snippet in `README.md` once per day (09:47 India time) and can also be run manually from **Actions → Refresh daily transmission**.
+
+The workflow requires GitHub Actions to have read/write access to repository contents:
+
+1. Open **Settings → Actions → General**.
+2. Under **Workflow permissions**, allow read and write permissions if repository policy requires it.
+3. Open **Actions → Refresh daily transmission → Run workflow** to test it.
+
+Project repository links are intentionally omitted until the corresponding repositories are public, so no URLs are guessed.
+
+The GIFs are custom-rendered animations, not AI-generated images. The README remains readable if external statistics services are temporarily unavailable.
