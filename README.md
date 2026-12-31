@@ -33,7 +33,7 @@ I'm a Computer Science undergraduate at **UPES, Dehradun**, interested in buildi
 
 ![NumPy](https://img.shields.io/badge/NumPy-0b1822?style=flat-square&logo=numpy&logoColor=74dcff)
 ![Pandas](https://img.shields.io/badge/Pandas-0b1822?style=flat-square&logo=pandas&logoColor=74dcff)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-0b1822?style=flat-square&logo=plotly&logoColor=74dcff)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-0b1822?style=flat-square&logo=matplotlib&logoColor=74dcff)
 ![scikit--learn](https://img.shields.io/badge/scikit--learn-0b1822?style=flat-square&logo=scikitlearn&logoColor=74dcff)
 ![XGBoost](https://img.shields.io/badge/XGBoost-0b1822?style=flat-square&logo=python&logoColor=74dcff)
 
