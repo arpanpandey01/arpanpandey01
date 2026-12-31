@@ -1,6 +1,7 @@
+ 
 <div align="center">
 
-<img src="assets/arpan-orbit-animated.gif" alt="ARPAN.OS — developer orbit" width="100%">
+<img src="assets/arpan-orbit.gif" alt="Developer orbital system" width="100%">
 
 **COMPUTER SCIENCE · SOFTWARE · PROBLEM SOLVING**
 
@@ -12,7 +13,7 @@
 
 ## `01 / SYSTEM PROFILE`
 
-I'm a Computer Science undergraduate at **UPES, Dehradun**. I like understanding how things work, solving problems, and turning ideas into practical software.
+I'm a Computer Science undergraduate at **UPES, Dehradun**. I enjoy understanding how things work, solving problems, and turning ideas into practical software.
 
 - **Working on:** Data Structures & Algorithms in C++
 - **Exploring:** Core CS, AI/ML and cybersecurity
