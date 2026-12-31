@@ -1,218 +1,96 @@
 <div align="center">
 
-<img src="./assets/nocturne-banner.png" width="100%" alt="NOCTURNE — Arpan Pandey's dark engineering workspace"/>
+<img src="assets/arpan-orbit.gif" alt="Arpan Pandey — A Developer Environment" width="100%">
 
-<br/>
-
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=17&duration=3000&pause=900&color=FFB547&center=true&vCenter=true&width=720&lines=ARPAN+PANDEY+%2F+COMPUTER+SCIENCE;C%2B%2B+%7C+DATA+STRUCTURES+%26+ALGORITHMS;PYTHON+%7C+MACHINE+LEARNING;BUILDING.+TESTING.+ITERATING."/>
-
-### SOFTWARE ENGINEERING • PROBLEM SOLVING • SYSTEMS
-
-<br/>
-
-<a href="https://github.com/arpanpandey01">
-  <img src="https://img.shields.io/badge/GitHub-arpanpandey01-161B22?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<a href="https://linkedin.com/in/arpan-pandey-95884b368/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="https://instagram.com/arpanpandey01">
-  <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
-</a>
-<a href="mailto:pandeyarpan2006@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=arpanpandey01&style=flat-square&color=FFB547&label=PROFILE+ACCESS"/>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0b1822?style=flat-square&logo=linkedin&logoColor=74dcff)](https://linkedin.com/in/arpan-pandey-95884b368/)
+[![Instagram](https://img.shields.io/badge/Instagram-Follow-0b1822?style=flat-square&logo=instagram&logoColor=74dcff)](https://instagram.com/arpanpandey01)
+[![Email](https://img.shields.io/badge/Email-Say_hello-0b1822?style=flat-square&logo=gmail&logoColor=74dcff)](mailto:pandeyarpan2006@gmail.com)
 
 </div>
 
 ---
 
-<div align="center">
+### `01 / CURRENT COORDINATES`
 
-`[ 01 ] SYSTEM.IDENTITY`
+I'm a Computer Science undergraduate interested in building useful software and understanding the systems behind it. I enjoy moving between problem-solving, core CS, and experiments in AI/ML.
 
-# ARPAN PANDEY
+- **Currently exploring:** DSA, core computer science, AI/ML and cybersecurity.
+- **Primary language for problem-solving:** C++.
+- **Approach:** Learn the fundamentals, build things, improve through iteration.
 
-**Computer Science Undergraduate · UPES, Dehradun · 2025—2029**
-
-</div>
-
-I'm a Computer Science student interested in building useful software, understanding how systems work, and solving problems through code.
-
-My current focus is strengthening my foundations in **Data Structures & Algorithms with C++**, while exploring **Python, machine learning, and practical software projects**.
-
-- `CURRENT FOCUS` — DSA, problem solving and core computer science.
-- `BUILDING` — Python applications and machine-learning projects.
-- `INTERESTS` — Software engineering, intelligent systems and cybersecurity.
-- `APPROACH` — Learn the fundamentals, build things, iterate.
-
----
+### `02 / TECHNOLOGY CONSTELLATION`
 
 <div align="center">
-
-`[ 02 ] TECHNICAL.ARSENAL`
-
-### Tools I Work With
-
-</div>
-
-<table>
-<tr>
-<td width="50%" valign="top">
 
 **LANGUAGES**
 
-<img src="https://skillicons.dev/icons?i=cpp,python,c&theme=dark" />
+![C](https://img.shields.io/badge/C-0b1822?style=flat-square&logo=c&logoColor=74dcff)
+![C++](https://img.shields.io/badge/C%2B%2B-0b1822?style=flat-square&logo=cplusplus&logoColor=74dcff)
+![Python](https://img.shields.io/badge/Python-0b1822?style=flat-square&logo=python&logoColor=74dcff)
+![SQL](https://img.shields.io/badge/SQL-0b1822?style=flat-square&logo=mysql&logoColor=74dcff)
 
-**DATA & MACHINE LEARNING**
+**DATA / MACHINE LEARNING**
 
-<img src="https://skillicons.dev/icons?i=numpy,pandas,sklearn&theme=dark" />
+![NumPy](https://img.shields.io/badge/NumPy-0b1822?style=flat-square&logo=numpy&logoColor=74dcff)
+![Pandas](https://img.shields.io/badge/Pandas-0b1822?style=flat-square&logo=pandas&logoColor=74dcff)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-0b1822?style=flat-square&logo=plotly&logoColor=74dcff)
+![scikit--learn](https://img.shields.io/badge/scikit--learn-0b1822?style=flat-square&logo=scikitlearn&logoColor=74dcff)
 
-</td>
-<td width="50%" valign="top">
+**TOOLS**
 
-**DATABASES**
-
-<img src="https://skillicons.dev/icons?i=mysql,sqlite&theme=dark" />
-
-**DEVELOPMENT TOOLS**
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" />
-
-</td>
-</tr>
-</table>
-
-<div align="center">
-<img src="https://img.shields.io/badge/Matplotlib-Visualization-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Canva-Design-00C4CC?style=flat-square&logo=canva&logoColor=white"/>
-</div>
-
----
-
-<div align="center">
-
-`[ 03 ] ACTIVE.OPERATIONS`
-
-### Selected Projects
+![Git](https://img.shields.io/badge/Git-0b1822?style=flat-square&logo=git&logoColor=74dcff)
+![GitHub](https://img.shields.io/badge/GitHub-0b1822?style=flat-square&logo=github&logoColor=74dcff)
+![SQLite](https://img.shields.io/badge/SQLite-0b1822?style=flat-square&logo=sqlite&logoColor=74dcff)
+![Plotly](https://img.shields.io/badge/Plotly-0b1822?style=flat-square&logo=plotly&logoColor=74dcff)
 
 </div>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+### `03 / ENGINEERING LOG`
 
-### 01 / Grafyx AI 2.0
+| Project | What it explores | Stack |
+|---|---|---|
+| **Grafyx AI 2.0** | Turning natural-language requests into data visualizations. | Python · Tkinter · SQLite · Plotly |
+| **Suspicious Login Detection** | Identifying potentially suspicious login activity using machine learning. | Python · XGBoost · Autoencoder |
+| **Adaptive Page Replacement** | Exploring page-replacement strategies in operating systems. | Add your implementation language |
 
-A natural-language-driven data visualization application that turns user instructions into meaningful charts and visual representations.
+> Replace the project names above with links to the corresponding repositories once they're public. I have intentionally not guessed repository URLs.
 
-**Stack**
+### `04 / DAILY TRANSMISSION`
 
-`Python` `SQLite` `Plotly` `Tkinter` `LLMs`
+<!-- DAILY_TRANSMISSION_START -->
+```cpp
+// A small reminder for today's build
+while (learning) {
+    solve();
+    build();
+    reflect();
+}
+```
+<!-- DAILY_TRANSMISSION_END -->
 
-</td>
-<td width="50%" valign="top">
+<sub>Daily transmission is refreshed automatically by GitHub Actions. Last update: see the latest workflow run.</sub>
 
-### 02 / Suspicious Login Detection
-
-A cybersecurity-focused machine-learning project that identifies potentially suspicious login behaviour using classification and anomaly-detection techniques.
-
-**Stack**
-
-`Python` `XGBoost` `Autoencoder` `ML`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 03 / Adaptive Page Replacement
-
-An operating-systems project exploring adaptive page replacement strategies and memory-management concepts.
-
-**Focus**
-
-`Operating Systems` `Algorithms` `Memory Management`
-
-</td>
-<td width="50%" valign="top">
-
-### 04 / What's Next?
-
-More experiments, practical builds and problem-solving projects are in progress.
-
-**Status**
-
-`LEARNING` `BUILDING` `ITERATING`
-
-</td>
-</tr>
-</table>
-
----
+### `05 / GITHUB TELEMETRY`
 
 <div align="center">
 
-`[ 04 ] PERFORMANCE.LOG`
+<img height="155" src="https://github-readme-stats.vercel.app/api?username=arpanpandey01&show_icons=true&hide_border=true&bg_color=070c14&title_color=74dcff&text_color=b9cbd4&icon_color=74dcff&ring_color=74dcff" alt="GitHub statistics">
+<img height="155" src="https://streak-stats.demolab.com?user=arpanpandey01&hide_border=true&background=070c14&ring=74dcff&fire=ffb759&currStreakLabel=74dcff&sideLabels=b9cbd4&dates=7893a3&currStreakNum=e8f5fa&sideNums=e8f5fa" alt="GitHub contribution streak">
 
-### GitHub Telemetry
+<img height="145" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arpanpandey01&layout=compact&hide_border=true&bg_color=070c14&title_color=74dcff&text_color=b9cbd4" alt="Most used languages">
 
 </div>
 
-<div align="center">
-<table>
-<tr>
-<td width="50%" align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=arpanpandey01&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FFB547&icon_color=FFB547&text_color=C9D1D9&ring_color=FFB547" height="170" alt="GitHub statistics"/>
-</td>
-<td width="50%" align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=arpanpandey01&layout=compact&hide_border=true&bg_color=0D1117&title_color=FFB547&text_color=C9D1D9" height="170" alt="Most used programming languages"/>
-</td>
-</tr>
-</table>
+### `06 / OPEN CHANNEL`
 
-<img src="https://streak-stats.demolab.com/?user=arpanpandey01&hide_border=true&background=0D1117&ring=FFB547&fire=FFB547&currStreakLabel=FFB547&sideLabels=C9D1D9&dates=8B949E" width="75%" alt="GitHub contribution streak"/>
-
-</div>
-
----
+If you found something useful here, or liked a project, leaving a ⭐ on the repository is a small gesture that genuinely helps keep the momentum going.
 
 <div align="center">
 
-`[ 05 ] CONTRIBUTION.TRACE`
+<img src="assets/closing-signal.gif" alt="Keep building. Keep exploring." width="100%">
 
-### The Work Leaves a Trace
+[**⭐ Star this profile repository**](https://github.com/arpanpandey01/arpanpandey01)
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=arpanpandey01&bg_color=0D1117&color=C9D1D9&line=FFB547&point=FFFFFF&area=true&area_color=5B3A12&hide_border=true" width="96%" alt="GitHub contribution activity"/>
-
-</div>
-
----
-
-<div align="center">
-
-`[ 06 ] OPERATOR.OUTSIDE_TERMINAL`
-
-**Beyond the keyboard:** Gaming · Badminton · Music · Technology · Anime
-
-<br/>
-
-### BUILD IN SILENCE. LET THE CODE SPEAK.
-
-<sub>Thanks for stopping by. Explore the repositories, follow the progress, and let's build something meaningful.</sub>
-
-<br/><br/>
-
-<a href="https://github.com/arpanpandey01?tab=repositories">
-  <img src="https://img.shields.io/badge/EXPLORE_REPOSITORIES-FFB547?style=for-the-badge&logo=github&logoColor=111111"/>
-</a>
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080A0F,50:151922,100:252B36&height=100&section=footer"/>
+[GitHub](https://github.com/arpanpandey01) · [LinkedIn](https://linkedin.com/in/arpan-pandey-95884b368/) · [Email](mailto:pandeyarpan2006@gmail.com)
 
 </div>
