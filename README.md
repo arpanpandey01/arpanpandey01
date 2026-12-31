@@ -10,15 +10,15 @@
 
 ---
 
-### `01 / CURRENT COORDINATES`
+### 01 / CURRENT COORDINATES
 
-I'm a Computer Science undergraduate interested in building useful software and understanding the systems behind it. I enjoy moving between problem-solving, core CS, and experiments in AI/ML.
+I'm a Computer Science undergraduate at **UPES, Dehradun**, interested in building useful software and understanding the systems behind it.
 
-- **Currently exploring:** DSA, core computer science, AI/ML and cybersecurity.
-- **Primary language for problem-solving:** C++.
-- **Approach:** Learn the fundamentals, build things, improve through iteration.
+- **Currently exploring:** Data Structures & Algorithms, core computer science, AI/ML and cybersecurity.
+- **Problem-solving language:** C++.
+- **Working style:** Understand the fundamentals. Build. Test. Iterate.
 
-### `02 / TECHNOLOGY CONSTELLATION`
+### 02 / TECHNOLOGY CONSTELLATION
 
 <div align="center">
 
@@ -35,6 +35,7 @@ I'm a Computer Science undergraduate interested in building useful software and 
 ![Pandas](https://img.shields.io/badge/Pandas-0b1822?style=flat-square&logo=pandas&logoColor=74dcff)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-0b1822?style=flat-square&logo=plotly&logoColor=74dcff)
 ![scikit--learn](https://img.shields.io/badge/scikit--learn-0b1822?style=flat-square&logo=scikitlearn&logoColor=74dcff)
+![XGBoost](https://img.shields.io/badge/XGBoost-0b1822?style=flat-square&logo=python&logoColor=74dcff)
 
 **TOOLS**
 
@@ -45,32 +46,30 @@ I'm a Computer Science undergraduate interested in building useful software and 
 
 </div>
 
-### `03 / ENGINEERING LOG`
+### 03 / SELECTED BUILDS
 
-| Project | What it explores | Stack |
+| Project | Focus | Built with |
 |---|---|---|
-| **Grafyx AI 2.0** | Turning natural-language requests into data visualizations. | Python · Tkinter · SQLite · Plotly |
-| **Suspicious Login Detection** | Identifying potentially suspicious login activity using machine learning. | Python · XGBoost · Autoencoder |
-| **Adaptive Page Replacement** | Exploring page-replacement strategies in operating systems. | Add your implementation language |
+| **Grafyx AI 2.0** | Turns natural-language requests into data visualizations. | Python · Tkinter · SQLite · Plotly |
+| **Suspicious Login Detection** | Experiments with identifying suspicious login activity. | Python · XGBoost · Autoencoder |
+| **Adaptive Page Replacement** | Explores page-replacement strategies and operating-system memory management. | Operating Systems |
 
-> Replace the project names above with links to the corresponding repositories once they're public. I have intentionally not guessed repository URLs.
+*Project repositories will be linked here as they become public.*
 
-### `04 / DAILY TRANSMISSION`
+### 04 / DAILY TRANSMISSION
 
 <!-- DAILY_TRANSMISSION_START -->
 ```cpp
-// A small reminder for today's build
-while (learning) {
-    solve();
-    build();
-    reflect();
+// First make it correct; then make it fast.
+if (is_valid(state)) {
+    update(state);
 }
 ```
 <!-- DAILY_TRANSMISSION_END -->
 
-<sub>Daily transmission is refreshed automatically by GitHub Actions. Last update: see the latest workflow run.</sub>
+<sub>A small code thought, refreshed daily by GitHub Actions.</sub>
 
-### `05 / GITHUB TELEMETRY`
+### 05 / GITHUB TELEMETRY
 
 <div align="center">
 
@@ -81,15 +80,13 @@ while (learning) {
 
 </div>
 
-### `06 / OPEN CHANNEL`
+### 06 / OPEN CHANNEL
 
-If you found something useful here, or liked a project, leaving a ⭐ on the repository is a small gesture that genuinely helps keep the momentum going.
+Always happy to connect with people who enjoy building, learning and solving problems.
 
 <div align="center">
 
-<img src="assets/closing-signal.gif" alt="Keep building. Keep exploring." width="100%">
-
-[**⭐ Star this profile repository**](https://github.com/arpanpandey01/arpanpandey01)
+<img src="assets/closing-signal.gif" alt="Thanks for exploring — keep building and exploring." width="100%">
 
 [GitHub](https://github.com/arpanpandey01) · [LinkedIn](https://linkedin.com/in/arpan-pandey-95884b368/) · [Email](mailto:pandeyarpan2006@gmail.com)
 
