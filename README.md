@@ -1,9 +1,11 @@
  
 <div align="center">
 
-<img src="assets/arpan-orbit.gif" alt="Developer orbital system" width="100%">
+# Arpan Pandey
 
-**COMPUTER SCIENCE · SOFTWARE · PROBLEM SOLVING**
+**Computer Science Undergraduate | Developer | Problem Solver**
+
+Building projects, exploring technology, and learning something new every day.
 
 [LinkedIn](https://linkedin.com/in/arpan-pandey-95884b368/) · [Instagram](https://instagram.com/arpanpandey01) · [Email](mailto:pandeyarpan2006@gmail.com)
 
@@ -11,67 +13,63 @@
 
 ---
 
-## `01 / SYSTEM PROFILE`
+### About Me
 
-I'm a Computer Science undergraduate at **UPES, Dehradun**. I enjoy understanding how things work, solving problems, and turning ideas into practical software.
+I'm a Computer Science undergraduate at **UPES, Dehradun**, interested in software development, problem-solving, and emerging technologies.
 
-- **Working on:** Data Structures & Algorithms in C++
-- **Exploring:** Core CS, AI/ML and cybersecurity
-- **Interested in:** Software engineering and building useful products
+- Currently strengthening my **Data Structures & Algorithms** skills using C++.
+- Exploring **Artificial Intelligence, Machine Learning, and Cybersecurity**.
+- Interested in building practical projects and understanding the fundamentals behind technology.
+- Always curious about how things work and how they can be made better.
 
-## `02 / TOOLCHAIN`
+### Tech Stack
 
-| Area | Tools and technologies |
+| Category | Technologies |
 |---|---|
-| Languages | C · C++ · Python · SQL |
-| Data & ML | NumPy · Pandas · Matplotlib · scikit-learn · XGBoost |
-| Development | Git · GitHub · SQLite · Tkinter · Plotly |
+| Languages | C, C++, Python, SQL |
+| Data & Machine Learning | NumPy, Pandas, Matplotlib, scikit-learn, XGBoost |
+| Development & Tools | Git, GitHub, SQLite, Tkinter, Plotly |
 
-## `03 / SELECTED BUILDS`
+### Projects
 
-<details>
-<summary><strong>01 — Grafyx AI 2.0</strong> · Natural-language data visualisation</summary>
-
-A Python application that turns natural-language requests into data visualisations.
+**Grafyx AI 2.0**  
+A Python-based application that converts natural-language requests into data visualisations.
 
 `Python` `Tkinter` `SQLite` `Plotly`
 
-</details>
-
-<details>
-<summary><strong>02 — Suspicious Login Detection</strong> · Cybersecurity / machine learning</summary>
-
-A machine-learning project exploring suspicious login activity using an XGBoost model and an autoencoder.
+**Suspicious Login Detection**  
+A cybersecurity project exploring suspicious login activity using machine learning.
 
 `Python` `XGBoost` `Autoencoder`
 
-</details>
-
-<details>
-<summary><strong>03 — Adaptive Page Replacement</strong> · Operating systems</summary>
-
-An implementation-focused project exploring page-replacement strategies and memory management.
+**Adaptive Page Replacement**  
+An operating systems project focused on page replacement strategies and memory management.
 
 `Operating Systems` `Algorithms`
 
-</details>
-
-## `04 / CURRENT LOOP`
+### Currently Learning
 
 ```cpp
-while (learning) {
-    solve_a_problem();
-    build_something();
-    review_the_fundamentals();
+while (curious) {
+    learn();
+    build();
+    solve_problems();
+    improve();
 }
 ```
+
+### Connect With Me
+
+I'm always open to learning, collaborating, and discussing interesting ideas.
+
+- **LinkedIn:** [Arpan Pandey](https://linkedin.com/in/arpan-pandey-95884b368/)
+- **GitHub:** [arpanpandey01](https://github.com/arpanpandey01)
+- **Email:** [pandeyarpan2006@gmail.com](mailto:pandeyarpan2006@gmail.com)
 
 ---
 
 <div align="center">
 
-**STAY CURIOUS. KEEP BUILDING.**
-
-[GitHub](https://github.com/arpanpandey01) · [LinkedIn](https://linkedin.com/in/arpan-pandey-95884b368/) · [Email](mailto:pandeyarpan2006@gmail.com)
+*Learn continuously. Build thoughtfully. Improve consistently.*
 
 </div>
