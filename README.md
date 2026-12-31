@@ -1,111 +1,153 @@
-
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:101B36,100:172554&height=190&section=header&text=Arpan%20Pandey&fontSize=48&fontColor=ffffff&fontAlignY=38&animation=fadeIn"/>
-
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=19&duration=2800&pause=900&color=60A5FA&center=true&vCenter=true&width=700&lines=Computer+Science+Undergraduate;C%2B%2B+%7C+DSA+Enthusiast;Python+%26+Machine+Learning;Building+Projects+and+Solving+Problems"/>
-
-### Aspiring Software Engineer | Problem Solver | Tech Enthusiast
+<img src="./assets/nocturne-banner.png" width="100%" alt="NOCTURNE — Arpan Pandey's dark engineering workspace"/>
 
 <br/>
 
-<a href="https://instagram.com/arpanpandey01">
-<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=17&duration=3000&pause=900&color=FFB547&center=true&vCenter=true&width=720&lines=ARPAN+PANDEY+%2F+COMPUTER+SCIENCE;C%2B%2B+%7C+DATA+STRUCTURES+%26+ALGORITHMS;PYTHON+%7C+MACHINE+LEARNING;BUILDING.+TESTING.+ITERATING."/>
+
+### SOFTWARE ENGINEERING • PROBLEM SOLVING • SYSTEMS
+
+<br/>
+
+<a href="https://github.com/arpanpandey01">
+  <img src="https://img.shields.io/badge/GitHub-arpanpandey01-161B22?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 <a href="https://linkedin.com/in/arpan-pandey-95884b368/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="https://instagram.com/arpanpandey01">
+  <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
 </a>
 <a href="mailto:pandeyarpan2006@gmail.com">
-<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=arpanpandey01&style=for-the-badge&color=2563EB&label=PROFILE+VISITORS"/>
+<img src="https://komarev.com/ghpvc/?username=arpanpandey01&style=flat-square&color=FFB547&label=PROFILE+ACCESS"/>
 
 </div>
 
 ---
-
-## ◉ About Me
-
-<img align="right" width="125" src="https://github.com/arpanpandey01.png"/>
-
-Hey! I'm **Arpan Pandey**, a Computer Science undergraduate at **UPES, Dehradun (2025–2029)**.
-
-I'm passionate about software development, problem-solving and exploring how technology can solve real-world problems.
-
-Currently, I'm focused on strengthening my programming fundamentals, mastering Data Structures & Algorithms and building practical projects involving Python and Machine Learning.
-
-- 🎓 B.Tech Computer Science Engineering
-- 💻 Practising DSA using C++
-- 🐍 Exploring Python, AI & Machine Learning
-- 🔐 Interested in Cybersecurity and intelligent systems
-- 🚀 Always learning, building and improving
-
-<br clear="right"/>
-
----
-
-## ◉ Tech Universe
 
 <div align="center">
 
-### Programming Languages
+`[ 01 ] SYSTEM.IDENTITY`
 
-<img src="https://skillicons.dev/icons?i=c,cpp,python"/>
+# ARPAN PANDEY
 
-### Libraries & Technologies
-
-<img src="https://skillicons.dev/icons?i=numpy,pandas,sklearn,mysql,git,github,vscode"/>
-
-<img src="https://img.shields.io/badge/Matplotlib-ffffff?style=flat-square&logo=python&logoColor=3776AB"/>
-<img src="https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white"/>
+**Computer Science Undergraduate · UPES, Dehradun · 2025—2029**
 
 </div>
 
+I'm a Computer Science student interested in building useful software, understanding how systems work, and solving problems through code.
+
+My current focus is strengthening my foundations in **Data Structures & Algorithms with C++**, while exploring **Python, machine learning, and practical software projects**.
+
+- `CURRENT FOCUS` — DSA, problem solving and core computer science.
+- `BUILDING` — Python applications and machine-learning projects.
+- `INTERESTS` — Software engineering, intelligent systems and cybersecurity.
+- `APPROACH` — Learn the fundamentals, build things, iterate.
+
 ---
 
-## ◉ Featured Projects
+<div align="center">
+
+`[ 02 ] TECHNICAL.ARSENAL`
+
+### Tools I Work With
+
+</div>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🚀 Grafyx AI 2.0
+**LANGUAGES**
 
-An intelligent data visualization application that transforms natural language instructions into meaningful visualizations.
+<img src="https://skillicons.dev/icons?i=cpp,python,c&theme=dark" />
 
-**Technologies:** Python, SQLite, Plotly, Tkinter, LLMs.
+**DATA & MACHINE LEARNING**
+
+<img src="https://skillicons.dev/icons?i=numpy,pandas,sklearn&theme=dark" />
 
 </td>
 <td width="50%" valign="top">
 
-### 🔐 Suspicious Login Detection
+**DATABASES**
 
-A machine learning-based cybersecurity project designed to identify potentially suspicious login activities.
+<img src="https://skillicons.dev/icons?i=mysql,sqlite&theme=dark" />
 
-**Technologies:** Python, XGBoost, Autoencoders, Machine Learning.
+**DEVELOPMENT TOOLS**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" />
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+<img src="https://img.shields.io/badge/Matplotlib-Visualization-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Canva-Design-00C4CC?style=flat-square&logo=canva&logoColor=white"/>
+</div>
+
+---
+
+<div align="center">
+
+`[ 03 ] ACTIVE.OPERATIONS`
+
+### Selected Projects
+
+</div>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 01 / Grafyx AI 2.0
+
+A natural-language-driven data visualization application that turns user instructions into meaningful charts and visual representations.
+
+**Stack**
+
+`Python` `SQLite` `Plotly` `Tkinter` `LLMs`
+
+</td>
+<td width="50%" valign="top">
+
+### 02 / Suspicious Login Detection
+
+A cybersecurity-focused machine-learning project that identifies potentially suspicious login behaviour using classification and anomaly-detection techniques.
+
+**Stack**
+
+`Python` `XGBoost` `Autoencoder` `ML`
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 💻 Adaptive Page Replacement
+### 03 / Adaptive Page Replacement
 
-An Operating Systems project exploring adaptive page replacement strategies and memory management.
+An operating-systems project exploring adaptive page replacement strategies and memory-management concepts.
 
-**Technologies:** Algorithms, Operating Systems, Programming.
+**Focus**
+
+`Operating Systems` `Algorithms` `Memory Management`
 
 </td>
 <td width="50%" valign="top">
 
-### 🧠 More Coming Soon
+### 04 / What's Next?
 
-Continuously experimenting with new ideas, developing projects and improving my technical skills.
+More experiments, practical builds and problem-solving projects are in progress.
 
-**Status:** Always Building.
+**Status**
+
+`LEARNING` `BUILDING` `ITERATING`
 
 </td>
 </tr>
@@ -113,78 +155,64 @@ Continuously experimenting with new ideas, developing projects and improving my 
 
 ---
 
-## ◉ Languages Around My Orbit
-
 <div align="center">
 
-<img src="https://www.gitskins.com/api/section/solar-orbits?username=arpanpandey01&avatar=https%3A%2F%2Fgithub.com%2Farpanpandey01.png&mode=dark" width="100%" alt="Arpan Pandey's programming languages as planets"/>
+`[ 04 ] PERFORMANCE.LOG`
+
+### GitHub Telemetry
+
+</div>
+
+<div align="center">
+<table>
+<tr>
+<td width="50%" align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=arpanpandey01&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FFB547&icon_color=FFB547&text_color=C9D1D9&ring_color=FFB547" height="170" alt="GitHub statistics"/>
+</td>
+<td width="50%" align="center">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=arpanpandey01&layout=compact&hide_border=true&bg_color=0D1117&title_color=FFB547&text_color=C9D1D9" height="170" alt="Most used programming languages"/>
+</td>
+</tr>
+</table>
+
+<img src="https://streak-stats.demolab.com/?user=arpanpandey01&hide_border=true&background=0D1117&ring=FFB547&fire=FFB547&currStreakLabel=FFB547&sideLabels=C9D1D9&dates=8B949E" width="75%" alt="GitHub contribution streak"/>
 
 </div>
 
 ---
 
-## ◉ GitHub Statistics
-
 <div align="center">
 
-<img width="100%" src="https://github-readme-stats.shion.dev/api?username=arpanpandey01&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=false"/>
+`[ 05 ] CONTRIBUTION.TRACE`
 
-<br/><br/>
+### The Work Leaves a Trace
 
-<img width="100%" src="https://streak-stats.demolab.com/?user=arpanpandey01&theme=tokyonight&hide_border=true"/>
-
-<br/><br/>
-
-<img width="100%" src="https://github-readme-stats.shion.dev/api/top-langs/?username=arpanpandey01&layout=compact&theme=tokyonight&hide_border=true"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=arpanpandey01&bg_color=0D1117&color=C9D1D9&line=FFB547&point=FFFFFF&area=true&area_color=5B3A12&hide_border=true" width="96%" alt="GitHub contribution activity"/>
 
 </div>
 
 ---
 
-## ◉ Contribution Activity
-
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=arpanpandey01&bg_color=0D1117&color=60A5FA&line=3B82F6&point=FFFFFF&area=true&hide_border=true"/>
+`[ 06 ] OPERATOR.OUTSIDE_TERMINAL`
 
-</div>
-
----
-
-## ◉ GitHub Achievements
-
-<div align="center">
-
-<img width="100%" src="https://github-profile-trophy.vercel.app/?username=arpanpandey01&theme=algolia&no-frame=true&no-bg=true&margin-w=8&row=2&column=4"/>
-
-</div>
-
----
-
-## ◉ My Development Philosophy
-
-<div align="center">
-
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight"/>
-
-<br/><br/>
-
-**Beyond the code:** Gaming • Badminton • Music • Technology • Anime
+**Beyond the keyboard:** Gaming · Badminton · Music · Technology · Anime
 
 <br/>
 
-### "Consistency beats intensity. Keep building."
+### BUILD IN SILENCE. LET THE CODE SPEAK.
 
-Thanks for visiting my corner of the internet!
+<sub>Thanks for stopping by. Explore the repositories, follow the progress, and let's build something meaningful.</sub>
 
-<br/>
+<br/><br/>
 
-<a href="https://github.com/arpanpandey01">
-<img src="https://img.shields.io/badge/Explore%20My%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<a href="https://github.com/arpanpandey01?tab=repositories">
+  <img src="https://img.shields.io/badge/EXPLORE_REPOSITORIES-FFB547?style=for-the-badge&logo=github&logoColor=111111"/>
 </a>
 
 <br/><br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:101B36,100:172554&height=110&section=footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080A0F,50:151922,100:252B36&height=100&section=footer"/>
 
 </div>
