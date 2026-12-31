@@ -1,34 +1,44 @@
-name: Update Daily Transmission
+name: Refresh ARPAN Orbit
 
 on:
   schedule:
-    # Runs daily at 04:17 UTC (09:47 IST)
+    # Refresh the GitHub data daily at 09:47 IST.
     - cron: "17 4 * * *"
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/update_orbit.py"
+      - ".github/workflows/update-orbit.yml"
 
 permissions:
   contents: write
 
 jobs:
-  update-transmission:
+  render-orbit:
     runs-on: ubuntu-latest
-
     steps:
-      - name: Checkout repository
+      - name: Check out profile repository
         uses: actions/checkout@v4
 
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
-          python-version: "3.x"
+          python-version: "3.12"
 
-      - name: Update daily transmission
-        run: python scripts/update_transmission.py
+      - name: Install renderer dependencies
+        run: pip install Pillow requests
 
-      - name: Commit and push changes
+      - name: Render solar-system animation
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: arpanpandey01
+        run: python scripts/update_orbit.py
+
+      - name: Commit updated animation
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md
-          git diff --cached --quiet || git commit -m "Update daily transmission"
+          git add assets/arpan-orbit.gif
+          git diff --cached --quiet || git commit -m "Refresh GitHub orbit animation"
           git push
