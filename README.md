@@ -1,75 +1,28 @@
- 
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-graph?username=antfu&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F11247099%3Fu%3D5c092d3773a443e480a294f2b67aa39395982f46%26v%3D4&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/map-graph?username=antfu&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F11247099%3Fu%3D5c092d3773a443e480a294f2b67aa39395982f46%26v%3D4&mode=dark&v=2026-11-11" width="100%" alt="A map of Anthony Fu's projects" />
+</picture>
 
-# Arpan Pandey
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-legend?username=antfu&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/map-legend?username=antfu&mode=dark&v=2026-11-11" width="100%" alt="Languages on the map" />
+</picture>
 
-**Computer Science Undergraduate | Developer | Problem Solver**
+<a href="https://github.com/antfu">GitHub</a> · <a href="https://antfu.me">Website</a>
 
-Building projects, exploring technology, and learning something new every day.
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-about?username=antfu&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/atlas-about?username=antfu&mode=dark&v=2026-11-11" width="100%" alt="About Anthony Fu: A ship in harbor is safe, but that is not what ships are built for" />
+</picture>
 
-[LinkedIn](https://linkedin.com/in/arpan-pandey-95884b368/) · [Instagram](https://instagram.com/arpanpandey01) · [Email](mailto:pandeyarpan2006@gmail.com)
+### Up close
 
-</div>
+<a href="https://vitest.dev"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=antfu&i=0&r=vitest&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=antfu&i=0&r=vitest&mode=dark&v=2026-11-11" width="49%" alt="vitest: Next generation testing framework powered by Vite." /></picture></a> <a href="https://sli.dev"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=antfu&i=1&r=slidev&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=antfu&i=1&r=slidev&mode=dark&v=2026-11-11" width="49%" alt="slidev: Presentation Slides for Developers" /></picture></a>
+<a href="https://unocss.dev"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=antfu&i=2&r=unocss&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=antfu&i=2&r=unocss&mode=dark&v=2026-11-11" width="49%" alt="unocss: The instant on-demand atomic CSS engine." /></picture></a> <a href="https://nuxt.com/modules/devtools"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=antfu&i=3&r=devtools&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=antfu&i=3&r=devtools&mode=dark&v=2026-11-11" width="49%" alt="devtools: Unleash Nuxt Developer Experience" /></picture></a>
 
----
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-log?username=antfu&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/atlas-log?username=antfu&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
 
-### About Me
-
-I'm a Computer Science undergraduate at **UPES, Dehradun**, interested in software development, problem-solving, and emerging technologies.
-
-- Currently strengthening my **Data Structures & Algorithms** skills using C++.
-- Exploring **Artificial Intelligence, Machine Learning, and Cybersecurity**.
-- Interested in building practical projects and understanding the fundamentals behind technology.
-- Always curious about how things work and how they can be made better.
-
-### Tech Stack
-
-| Category | Technologies |
-|---|---|
-| Languages | C, C++, Python, SQL |
-| Data & Machine Learning | NumPy, Pandas, Matplotlib, scikit-learn, XGBoost |
-| Development & Tools | Git, GitHub, SQLite, Tkinter, Plotly |
-
-### Projects
-
-**Grafyx AI 2.0**  
-A Python-based application that converts natural-language requests into data visualisations.
-
-`Python` `Tkinter` `SQLite` `Plotly`
-
-**Suspicious Login Detection**  
-A cybersecurity project exploring suspicious login activity using machine learning.
-
-`Python` `XGBoost` `Autoencoder`
-
-**Adaptive Page Replacement**  
-An operating systems project focused on page replacement strategies and memory management.
-
-`Operating Systems` `Algorithms`
-
-### Currently Learning
-
-```cpp
-while (curious) {
-    learn();
-    build();
-    solve_problems();
-    improve();
-}
-```
-
-### Connect With Me
-
-I'm always open to learning, collaborating, and discussing interesting ideas.
-
-- **LinkedIn:** [Arpan Pandey](https://linkedin.com/in/arpan-pandey-95884b368/)
-- **GitHub:** [arpanpandey01](https://github.com/arpanpandey01)
-- **Email:** [pandeyarpan2006@gmail.com](mailto:pandeyarpan2006@gmail.com)
-
----
-
-<div align="center">
-
-*Learn continuously. Build thoughtfully. Improve consistently.*
-
-</div>
+<sub>Project Map · drawn from my public repositories · made with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub>
