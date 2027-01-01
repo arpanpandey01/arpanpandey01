@@ -1,28 +1,105 @@
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=arpanpandey01"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-graph?username=arpanpandey01&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F220737399%3Fu%3D8fb4c551a0c237edf9a6bffb9932a7250010c820%26v%3D4&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/map-graph?username=arpanpandey01&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F220737399%3Fu%3D8fb4c551a0c237edf9a6bffb9932a7250010c820%26v%3D4&mode=dark&v=2026-11-11" width="100%" alt="A map of Arpan Pandey's projects" />
-</picture></a>
+<div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-legend?username=arpanpandey01&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/map-legend?username=arpanpandey01&mode=dark&v=2026-11-11" width="100%" alt="Languages on the map" />
-</picture>
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&utm_medium=readme&utm_campaign=header_image&utm_content=arpanpandey01">
+<img src="https://www.gitskins.com/api/section/map-graph?username=arpanpandey01&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F220737399%3Fu%3D8fb4c551a0c237edf9a6bffb9932a7250010c820%26v%3D4&mode=dark&v=2026-11-11" width="100%" alt="Map of my GitHub projects and repositories">
+</a>
 
-<a href="https://github.com/arpanpandey01">GitHub</a>
+<sub>My repositories, connections and development journey · Visualised with GitSkins</sub>
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-about?username=arpanpandey01&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/atlas-about?username=arpanpandey01&mode=dark&v=2026-11-11" width="100%" alt="About Arpan Pandey: Beginner programmer exploring C and Python · Currently learning programming fundamentals &amp;amp; Git · Building small projects" />
-</picture>
+</div>
 
-### Up close
+---
 
-<a href="https://github.com/arpanpandey01/100_Days_DSA-"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=arpanpandey01&i=0&r=100_Days_DSA-&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=arpanpandey01&i=0&r=100_Days_DSA-&mode=dark&v=2026-11-11" width="49%" alt="100_Days_DSA-: This repository is part of the 100 Days of DSA in C initiative started in our college to promote consistent learning and problem-solving using the C programming language. Daily DSA practice in C  Clear and structured solutions  A consistency-driven learning approach." /></picture></a> <a href="https://github.com/arpanpandey01/arpanpandey01"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=arpanpandey01&i=1&r=arpanpandey01&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=arpanpandey01&i=1&r=arpanpandey01&mode=dark&v=2026-11-11" width="49%" alt="arpanpandey01: " /></picture></a>
-<a href="https://github.com/arpanpandey01/C-Lab-Experiments"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=arpanpandey01&i=2&r=C-Lab-Experiments&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=arpanpandey01&i=2&r=C-Lab-Experiments&mode=dark&v=2026-11-11" width="49%" alt="C-Lab-Experiments: A collection of lab experiments completed during the first semester at UPES, maintained as a record of practical work." /></picture></a> <a href="https://github.com/arpanpandey01/100-Days_of_Code"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=arpanpandey01&i=3&r=100-Days_of_Code&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=arpanpandey01&i=3&r=100-Days_of_Code&mode=dark&v=2026-11-11" width="49%" alt="100-Days_of_Code: A collection of daily coding challenges and solutions completed as part of the 100 Days of Code initiative at UPES Dehradun. This repository documents my journey of consistent coding practice for 100 days, covering problem-solving, algorithms, data structures, and more." /></picture></a>
+<div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-log?username=arpanpandey01&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/atlas-log?username=arpanpandey01&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
-</picture>
+# ARPAN PANDEY
 
-<sub>Project Map · drawn from my public repositories · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=arpanpandey01">GitSkins</a></sub>
+**Computer Science Undergraduate · Developer · Problem Solver**
+
+*Learning the fundamentals. Building things that matter.*
+
+[LinkedIn](https://linkedin.com/in/arpan-pandey-95884b368/) · [GitHub](https://github.com/arpanpandey01) · [Instagram](https://instagram.com/arpanpandey01) · [Email](mailto:pandeyarpan2006@gmail.com)
+
+</div>
+
+## 01 — THE DEVELOPER
+
+I'm a Computer Science undergraduate at **UPES, Dehradun**, interested in understanding how technology works and using that knowledge to build practical solutions.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**WHO I AM**
+
+- Curious about technology and software.
+- Enjoy solving problems and learning by building.
+- Interested in understanding concepts beyond just writing code.
+
+</td>
+<td width="50%" valign="top">
+
+**CURRENT FOCUS**
+
+- Data Structures & Algorithms in C++.
+- Core Computer Science fundamentals.
+- Exploring AI/ML and cybersecurity.
+- Developing practical software projects.
+
+</td>
+</tr>
+</table>
+
+## 02 — TECHNICAL TOOLKIT
+
+| Domain | Technologies |
+|---|---|
+| Languages | C · C++ · Python · SQL |
+| Data & Machine Learning | NumPy · Pandas · Matplotlib · scikit-learn · XGBoost |
+| Development | Git · GitHub · SQLite · Tkinter · Plotly |
+
+## 03 — SELECTED PROJECTS
+
+**Grafyx AI 2.0**  
+A Python application that translates natural-language requests into data visualisations.
+
+`Python` `Tkinter` `SQLite` `Plotly`
+
+**Suspicious Login Detection**  
+A cybersecurity project exploring suspicious login activity using machine learning models.
+
+`Python` `XGBoost` `Autoencoder`
+
+**Adaptive Page Replacement**  
+An operating systems project exploring page replacement strategies and memory management.
+
+`Operating Systems` `Algorithms`
+
+## 04 — THE LEARNING LOOP
+
+```cpp
+while (curious) {
+    learn();
+    solve_problems();
+    build_projects();
+    improve();
+}
+```
+
+Always learning, experimenting and getting better one project at a time.
+
+---
+
+## 05 — UNTIL THE NEXT BUILD
+
+<div align="center">
+
+*“It's not who I am underneath, but what I do that defines me.”*
+
+**— Batman Begins**
+
+<img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExNm85bW9vYXppOHdkcTZ1Njdlc2IwNWZmMXdib2x2bmVuM2FjcHltZyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/I0ZIcLxQLivC8ByyXv/giphy.gif" width="85%" alt="Batman cinematic GIF">
+
+*Stay curious. Keep building.*
+
+</div>
